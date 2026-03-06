@@ -25,7 +25,7 @@
         };
       in rec {
         devShells.default = pkgs.mkShell {
-          name = "rust-ratatui-template";
+          name = "binary-puzzles";
           packages = with pkgs; [
             rust-toolchain
           ];
